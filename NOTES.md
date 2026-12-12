@@ -1,0 +1,16 @@
+# Project Notes — decisions and why
+
+## Week 1 — Eval set
+- Built 26 eval questions (VI + EN) before writing any code, so every change can be measured.
+- Question types: single-fact, multi-source, partial, unanswerable, false-premise, ambiguous — each tests a different failure.
+- Key facts only contain info the answer adds (not words from the question), so grading isn't fooled.
+- Plan: grade with an LLM judge using key facts as the rubric, then check the judge against my own grading on ~20 answers.
+
+## Week 2 — Data collection
+- Gov sites (Services Australia, ATO, Fair Work…) block scrapers (403). I chose not to bypass bot protection; saved pages manually from the browser and built a local-file ingestion mode instead.
+- myGov needs JavaScript, so downloading gave only the menu; a browser save fixed it.
+- Quality filter: pages under 500 chars are rejected. Short pages I've reviewed by hand go in allow_short.txt — automatic filter + human review for exceptions.
+- Gov URLs change (Fair Work redirected minimum-wages). Eval URLs updated; "Date checked" tracks this.
+- Some facts only appear in the page title/meta description (RHCA–New Zealand), so I keep title + description as metadata for the chunker to use.
+- Q12 source moved from the RTA entry-to-the-property page (no "7 days" in its text) to the routine inspections page, which states both facts.
+- Q5 needed a third source (RHCA visiting New Zealand page) because neither original page mentioned New Zealand in its text.

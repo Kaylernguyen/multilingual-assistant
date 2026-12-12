@@ -60,16 +60,16 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Source URL: https://www.servicesaustralia.gov.au/about-reciprocal-health-care-agreements
 - Source URL: https://www.smartraveller.gov.au/travel-essentials/travel-health/using-healthcare-agreement-medical-care
 - Source URL: https://www.servicesaustralia.gov.au/reciprocal-health-care-agreement-visiting-new-zealand?context=22481
-- Date checked: 2026-12-03
+- Date checked: 2026-12-12
 
 ## Q6
 - Language: EN
 - Type: single-fact
 - Question: How can I create a myGov account?
-- Expected answer (short): Visit myGov and select "Create account".
-- Key facts: [select "Create account" on myGov]
+- Expected answer (short): Create an account on myGov using your email address.
+- Key facts: [sign up with email address]
 - Source URL: https://my.gov.au/en/create-account/
-- Date checked: 2026-12-03
+- Date checked: 2026-12-12
 
 ## Q7
 - Language: EN

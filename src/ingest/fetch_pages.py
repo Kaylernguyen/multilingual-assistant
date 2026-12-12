@@ -184,9 +184,13 @@ def load_from_dir(html_dir: Path, eval_urls: list[str]) -> None:
     write_failures(RAW_DIR / "failed_files.txt", failed, len(files))
 
     # Tell the user which eval URLs still have no JSON at all (from either mode).
+    # A JSON left over from an earlier run still counts, but we warn so a failure isn't hidden.
     missing = [u for u in eval_urls if u not in covered and not (RAW_DIR / url_to_filename(u)).exists()]
     for u in missing:
         log.warning("Still missing: %s", u)
+    stale = [u for u in eval_urls if u not in covered and (RAW_DIR / url_to_filename(u)).exists()]
+    for u in stale:
+        log.warning("Not refreshed this run (using an older JSON): %s", u)
     if not missing:
         log.info("Every Source URL in questions.md now has a JSON file in %s", RAW_DIR)
 
