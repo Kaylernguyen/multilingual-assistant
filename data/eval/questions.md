@@ -59,6 +59,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Key facts: [yes, agreement exists; does not replace travel insurance]
 - Source URL: https://www.servicesaustralia.gov.au/about-reciprocal-health-care-agreements
 - Source URL: https://www.smartraveller.gov.au/travel-essentials/travel-health/using-healthcare-agreement-medical-care
+- Source URL: https://www.servicesaustralia.gov.au/reciprocal-health-care-agreement-visiting-new-zealand?context=22481
 - Date checked: 2026-12-03
 
 ## Q6
@@ -85,7 +86,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Question: What is the National Minimum Wage in Australia?
 - Expected answer (short): $26.44 per hour, or $1,004.90 per week.
 - Key facts: [$26.44 per hour, $1,004.90 per week]
-- Source URL: https://www.fairwork.gov.au/minimum-wages
+- Source URL: https://www.fairwork.gov.au/pay-and-wages/minimum-wages
 - Date checked: 2026-12-03
 
 ## Q9
@@ -121,7 +122,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Question: Ở Queensland, chủ nhà phải báo trước bao nhiêu ngày cho một đợt kiểm tra định kỳ?
 - Expected answer (short): 7 ngày, và không quá một lần mỗi 3 tháng.
 - Key facts: [7 days notice, max once every 3 months]
-- Source URL: https://www.rta.qld.gov.au/renting/during-a-tenancy/entry-to-the-property
+- Source URL: https://www.rta.qld.gov.au/during-a-tenancy/living-in-the-property/routine-inspections
 - Date checked: 2026-12-12
 
 ## Q13
@@ -187,7 +188,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Key facts: [TFN, 48 hours per fortnight limit, minimum wage applies]
 - Source URL: https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn
 - Source URL: https://www.education.gov.au/international-education/support-international-students/rights-international-students-work
-- Source URL: https://www.fairwork.gov.au/minimum-wages
+- Source URL: https://www.fairwork.gov.au/pay-and-wages/minimum-wages
 - Date checked: 2026-12-12
 
 ## Q20
@@ -197,7 +198,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): No. Work-hour limits (48 hours per fortnight) still apply, but workplace rights and minimum wage protections remain.
 - Key facts: [no, 48 hours per fortnight limit, same workplace rights, minimum wage applies]
 - Source URL: https://www.education.gov.au/international-education/support-international-students/rights-international-students-work
-- Source URL: https://www.fairwork.gov.au/minimum-wages
+- Source URL: https://www.fairwork.gov.au/pay-and-wages/minimum-wages
 - Date checked: 2026-12-12
 
 ## Q21
@@ -215,7 +216,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Question: Mức lương tối thiểu quốc gia ở Úc là bao nhiêu?
 - Expected answer (short): $26.44 mỗi giờ hoặc $1,004.90 mỗi tuần.
 - Key facts: [$26.44 per hour, $1,004.90 per week]
-- Source URL: https://www.fairwork.gov.au/minimum-wages
+- Source URL: https://www.fairwork.gov.au/pay-and-wages/minimum-wages
 - Date checked: 2026-12-12
 
 ## Q23
