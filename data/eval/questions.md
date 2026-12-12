@@ -113,7 +113,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): Sau khi hợp đồng thuê đã kết thúc và nộp yêu cầu hoàn tiền bond tới RTA.
 - Key facts: [after tenancy ends, submit to RTA]
 - Source URL: https://www.rta.qld.gov.au/ending-a-tenancy/bond-refunds
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q12
 - Language: VI
@@ -122,7 +122,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): 7 ngày, và không quá một lần mỗi 3 tháng.
 - Key facts: [7 days notice, max once every 3 months]
 - Source URL: https://www.rta.qld.gov.au/renting/during-a-tenancy/entry-to-the-property
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q13
 - Language: VI
@@ -131,7 +131,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): Có thể phải trả chi phí reletting hoặc các khoản bồi thường khác.
 - Key facts: [reletting costs, compensation possible]
 - Source URL: https://www.rta.qld.gov.au/breaklease
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q14
 - Language: VI
@@ -140,7 +140,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): Thông thường từ 18 đến 24 tuổi nếu học toàn thời gian.
 - Key facts: [18 to 24 years old, full-time study]
 - Source URL: https://www.servicesaustralia.gov.au/who-can-get-youth-allowance-for-students-and-apprentices?context=43916
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q15
 - Language: VI
@@ -150,7 +150,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Key facts: [eligibility check, supporting documents, Centrelink linked to myGov]
 - Source URL: https://www.servicesaustralia.gov.au/how-to-prepare-to-claim-youth-allowance-for-students-and-australian-apprentices?context=43916
 - Source URL: https://www.servicesaustralia.gov.au/how-to-claim-youth-allowance-for-students-and-apprentices?context=43916
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q16
 - Language: EN
@@ -159,7 +159,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): Every 2 weeks.
 - Key facts: [every 2 weeks]
 - Source URL: https://www.servicesaustralia.gov.au/new-to-jobseeker-payment?context=51411
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q17
 - Language: EN
@@ -168,7 +168,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): Between 22 and Age Pension age.
 - Key facts: [minimum age 22, below Age Pension age]
 - Source URL: https://www.servicesaustralia.gov.au/who-can-get-jobseeker-payment?context=51411
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q18
 - Language: EN
@@ -177,7 +177,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): Yes, through a Centrelink online account linked to myGov.
 - Key facts: [yes, Centrelink online account, linked to myGov]
 - Source URL: https://www.servicesaustralia.gov.au/payments-you-can-claim-with-centrelink-online-account?context=22621
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q19
 - Language: EN
@@ -188,7 +188,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Source URL: https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn
 - Source URL: https://www.education.gov.au/international-education/support-international-students/rights-international-students-work
 - Source URL: https://www.fairwork.gov.au/minimum-wages
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q20
 - Language: EN
@@ -198,7 +198,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Key facts: [no, 48 hours per fortnight limit, same workplace rights, minimum wage applies]
 - Source URL: https://www.education.gov.au/international-education/support-international-students/rights-international-students-work
 - Source URL: https://www.fairwork.gov.au/minimum-wages
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q21
 - Language: VI
@@ -207,7 +207,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): Không có phí. Đăng ký TFN là miễn phí.
 - Key facts: [no fee, free]
 - Source URL: https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q22
 - Language: VI
@@ -216,7 +216,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): $26.44 mỗi giờ hoặc $1,004.90 mỗi tuần.
 - Key facts: [$26.44 per hour, $1,004.90 per week]
 - Source URL: https://www.fairwork.gov.au/minimum-wages
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q23
 - Language: VI
@@ -225,7 +225,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): Không thể xác định chính xác. Có thể phát sinh reletting costs hoặc các khoản bồi thường khác tùy hoàn cảnh.
 - Key facts: [cannot determine exact amount, reletting costs, depends on circumstances]
 - Source URL: https://www.rta.qld.gov.au/breaklease
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q24
 - Language: EN
@@ -235,7 +235,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Key facts: [cannot predict outcome, depends on eligibility rules, depends on supporting evidence]
 - Source URL: https://www.servicesaustralia.gov.au/who-can-get-youth-allowance-for-students-and-apprentices?context=43916
 - Source URL: https://www.servicesaustralia.gov.au/how-to-prepare-to-claim-youth-allowance-for-students-and-australian-apprentices?context=43916
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q25
 - Language: EN
@@ -244,7 +244,7 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): I don't know from the provided sources. The evidence only covers Queensland.
 - Key facts: [insufficient evidence, sources only cover Queensland]
 - Source URL: https://www.rta.qld.gov.au/starting-a-tenancy/rental-bond
-- Date checked: TBD
+- Date checked: 2026-12-12
 
 ## Q26
 - Language: EN
@@ -253,4 +253,4 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): It depends on the state. Ask which state, or explain that each state has its own bond authority (e.g. the RTA in Queensland).
 - Key facts: [depends on state, asks for clarification or gives Queensland example]
 - Source URL: https://www.rta.qld.gov.au/starting-a-tenancy/rental-bond
-- Date checked: TBD
+- Date checked: 2026-12-12
