@@ -14,3 +14,11 @@
 - Some facts only appear in the page title/meta description (RHCA–New Zealand), so I keep title + description as metadata for the chunker to use.
 - Q12 source moved from the RTA entry-to-the-property page (no "7 days" in its text) to the routine inspections page, which states both facts.
 - Q5 needed a third source (RHCA visiting New Zealand page) because neither original page mentioned New Zealand in its text.
+
+
+
+- baseline index: 148chunks x 384 dims. Cross-lingual retrieval works (VI question - EN medicare page). Top-5 tends to come from one page, which is a risk for multi-source questions.
+
+Baseline (fixed-size 500/100 chunks, e5-small, 19 pages): recall@5 = 0.88 (23/26). EN 0.85, VI 0.92 (1-question difference, not significant). Partial questions weakest (1/3).
+
+Q23 analysis: the English version of the question retrieves the break-lease page at #2; the Vietnamese version misses it entirely → cross-lingual weakness in e5-small for this phrasing. Both rank a JobSeeker page #1, likely matching "pay" to "payment" rather than the lease topic.

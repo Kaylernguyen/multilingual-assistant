@@ -48,9 +48,17 @@ def search(question: str, model: SentenceTransformer, chunks: list[dict], vector
 
     scores = vectors @ question_vector
 
-    top_k_indices = np.argsort(scores)[-k:][::-1]
-    for i in top_k_indices:
+    ranked = np.argsort(scores)[::-1] # all chunk indices, best first
+    seen_urls = set()
+
+    for i in ranked:
+        url = chunks[i]["url"]
+        if url in seen_urls:
+            continue
         results.append((float(scores[i]), chunks[i]))
+        seen_urls.add(url)
+        if len(results) >= k:
+            break
 
     return results
 

@@ -96,7 +96,9 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Expected answer (short): JobSeeker Payment.
 - Key facts: [JobSeeker Payment]
 - Source URL: https://www.servicesaustralia.gov.au/jobseeker-payment
-- Date checked: 2026-12-03
+- Source URL: https://www.servicesaustralia.gov.au/new-to-jobseeker-payment?context=51411
+- Source URL: https://www.servicesaustralia.gov.au/who-can-get-jobseeker-payment?context=51411
+- Date checked: 2026-12-31
 
 ## Q10
 - Language: EN
