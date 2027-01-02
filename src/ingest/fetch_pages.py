@@ -1,16 +1,20 @@
 """Turn the eval set's Source URLs into clean JSON files in data/raw/.
 
-Two modes (run from the repo root):
+Modes (run from the repo root):
 
     # 1. Download every Source URL from data/eval/questions.md
     .venv/Scripts/python -m src.ingest.fetch_pages
+
+    # 1b. Download the URLs listed in a text file (one per line; blank lines and # comments ignored)
+    .venv/Scripts/python -m src.ingest.fetch_pages --urls-file data/distractors.txt
 
     # 2. Read pages you saved from your browser (File > Save as, "Webpage, Complete" or "HTML only")
     .venv/Scripts/python -m src.ingest.fetch_pages --from-dir            # uses data/raw_html/
     .venv/Scripts/python -m src.ingest.fetch_pages --from-dir some/dir
 
 Output: one file per page in data/raw/, shaped {url, title, description, text, fetched_at}.
-Failures are logged and listed in data/raw/failed_urls.txt (web mode)
+Failures are logged and listed in data/raw/failed_urls.txt (web mode),
+data/raw/failed_<file stem>.txt (--urls-file mode)
 or data/raw/failed_files.txt (local mode).
 """
 
@@ -45,6 +49,12 @@ def read_source_urls(path: Path) -> list[str]:
     """Return unique 'Source URL:' values in the order they first appear."""
     urls = re.findall(r"Source URL:\s*(\S+)", path.read_text(encoding="utf-8"))
     return list(dict.fromkeys(urls))  # dedupe, keep order
+
+
+def read_url_lines(path: Path) -> list[str]:
+    """Return the lines of a URL list file, skipping blank lines and # comments, deduped in order."""
+    lines = [line.strip() for line in path.read_text(encoding="utf-8").splitlines()]
+    return list(dict.fromkeys(line for line in lines if line and not line.startswith("#")))
 
 
 def url_to_filename(url: str) -> str:
@@ -97,7 +107,7 @@ def write_failures(path: Path, failed: list[tuple[str, str]], total: int) -> Non
 
 # ---------- mode 1: download from the web ----------
 
-def fetch_from_web(urls: list[str]) -> None:
+def fetch_from_web(urls: list[str], failures_file: Path = RAW_DIR / "failed_urls.txt") -> None:
     failed: list[tuple[str, str]] = []
     for i, url in enumerate(urls):
         if i > 0:
@@ -113,7 +123,7 @@ def fetch_from_web(urls: list[str]) -> None:
         out = save_page(page)
         log.info("OK %s -> %s (%d chars)", url, out.name, len(page["text"]))
 
-    write_failures(RAW_DIR / "failed_urls.txt", failed, len(urls))
+    write_failures(failures_file, failed, len(urls))
 
 
 # ---------- mode 2: read browser-saved HTML files ----------
@@ -197,14 +207,28 @@ def load_from_dir(html_dir: Path, eval_urls: list[str]) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument(
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
         "--from-dir", nargs="?", const=HTML_DIR, type=Path, metavar="DIR",
         help=f"read saved .html files instead of downloading (default DIR: {HTML_DIR.relative_to(ROOT)})",
+    )
+    mode.add_argument(
+        "--urls-file", type=Path, metavar="FILE",
+        help="download the URLs in FILE (one per line) instead of the Source URLs in questions.md",
     )
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     RAW_DIR.mkdir(parents=True, exist_ok=True)
+
+    if args.urls_file:
+        if not args.urls_file.is_file():
+            parser.error(f"{args.urls_file} is not a file")
+        urls = read_url_lines(args.urls_file)
+        log.info("Found %d unique URLs in %s", len(urls), args.urls_file.name)
+        fetch_from_web(urls, RAW_DIR / f"failed_{args.urls_file.stem}.txt")
+        return
+
     urls = read_source_urls(QUESTIONS_FILE)
     log.info("Found %d unique source URLs in %s", len(urls), QUESTIONS_FILE.name)
 

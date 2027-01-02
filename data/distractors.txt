@@ -1,0 +1,57 @@
+# Distractor pages for the index: RTA renting topics that are NOT Source URLs in data/eval/questions.md.
+# Picked by hand from https://www.rta.qld.gov.au/sitemap.xml on 2027-01-02 (leaf content pages only;
+# hubs, forms, podcasts and webinars skipped). robots.txt allows all of these paths.
+# Left out: /ending-a-tenancy/ending-a-tenancy-agreement/when-a-property-is-for-sale (same text as the
+# during-a-tenancy page below) and .../ending-an-agreement-early-breaking-a-lease (/breaklease, an eval Source URL, redirects there).
+# Fetch with: .venv/Scripts/python -m src.ingest.fetch_pages --urls-file data/distractors.txt
+
+# Repairs and maintenance
+https://www.rta.qld.gov.au/who-is-responsible-for-repairs
+https://www.rta.qld.gov.au/during-a-tenancy/repairs/emergency-repairs
+https://www.rta.qld.gov.au/during-a-tenancy/repairs/routine-repairs
+https://www.rta.qld.gov.au/during-a-tenancy/repairs/repair-orders
+https://www.rta.qld.gov.au/during-a-tenancy/maintenance/mould
+https://www.rta.qld.gov.au/during-a-tenancy/maintenance/smoke-alarms
+https://www.rta.qld.gov.au/during-a-tenancy/maintenance/electrical-safety
+https://www.rta.qld.gov.au/during-a-tenancy/minimum-housing-standards
+
+# Pets, entry and living in the property
+https://www.rta.qld.gov.au/during-a-tenancy/living-in-the-property/renting-with-pets
+https://www.rta.qld.gov.au/during-a-tenancy/living-in-the-property/entry-to-the-property/entry-in-general-tenancies-and-moveable-dwellings
+https://www.rta.qld.gov.au/during-a-tenancy/events-that-impact-the-agreement/when-a-property-is-for-sale
+https://www.rta.qld.gov.au/ending-a-tenancy/open-houses-and-viewings
+https://www.rta.qld.gov.au/during-a-tenancy/living-in-the-property/quiet-enjoyment
+https://www.rta.qld.gov.au/during-a-tenancy/living-in-the-property/fixtures-and-structural-changes
+https://www.rta.qld.gov.au/during-a-tenancy/living-in-the-property/taking-photos-in-a-rental-property
+https://www.rta.qld.gov.au/during-a-tenancy/living-in-the-property/break-ins-and-property-crime
+https://www.rta.qld.gov.au/during-a-tenancy/breach-of-the-agreement/tenant-breaches-the-agreement
+
+# Rent and bills
+https://www.rta.qld.gov.au/during-a-tenancy/rent-and-other-bills/rent-increases
+https://www.rta.qld.gov.au/during-a-tenancy/rent-and-other-bills/rent-decreases
+https://www.rta.qld.gov.au/during-a-tenancy/rent-and-other-bills/rent-payments
+https://www.rta.qld.gov.au/during-a-tenancy/rent-and-other-bills/rent-in-advance
+https://www.rta.qld.gov.au/during-a-tenancy/rent-and-other-bills/non-payment-of-rent
+https://www.rta.qld.gov.au/during-a-tenancy/rent-and-other-bills/rent-bidding
+https://www.rta.qld.gov.au/during-a-tenancy/rent-and-other-bills/water-charging
+https://www.rta.qld.gov.au/during-a-tenancy/rent-and-other-bills/holding-deposits-and-key-deposits
+
+# Ending a tenancy
+https://www.rta.qld.gov.au/ending-a-tenancy/notice-periods-for-ending-a-tenancy
+https://www.rta.qld.gov.au/ending-a-tenancy/ending-a-tenancy-agreement/excessive-hardship
+https://www.rta.qld.gov.au/ending-a-tenancy/ending-a-tenancy-agreement/retaliatory-action
+https://www.rta.qld.gov.au/ending-a-tenancy/ending-a-tenancy-agreement/goods-and-documents-left-behind
+https://www.rta.qld.gov.au/ending-a-tenancy/vacating-a-property/cleaning
+https://www.rta.qld.gov.au/ending-a-tenancy/vacating-a-property/exit-condition-report
+https://www.rta.qld.gov.au/ending-a-tenancy/vacating-a-property/fair-wear-and-tear
+
+# Disputes
+https://www.rta.qld.gov.au/disputes/self-resolving-tenancy-issues
+https://www.rta.qld.gov.au/disputes/rta-dispute-resolution-service
+https://www.rta.qld.gov.au/disputes/qcat-dispute-options-and-application
+
+# Starting and before renting
+https://www.rta.qld.gov.au/starting-a-tenancy/entry-condition-report
+https://www.rta.qld.gov.au/starting-a-tenancy/locks-and-security
+https://www.rta.qld.gov.au/before-renting/choosing-a-rental-property/rental-scams
+https://www.rta.qld.gov.au/before-renting/types-of-tenancy-agreements/share-homes-and-co-tenancies
