@@ -3,3 +3,4 @@ __pycache__/
 .env
 data/raw/
 data/raw_html/
+data/index/

@@ -46,6 +46,8 @@ def chunk_page(page: dict, size: int = 500, overlap: int = 100) -> list[dict]:
             "title": title,
             "text": title + "\n" + piece.strip()
         })
+        if end >= len(text):
+            break
         start += step
         next_space = text.find(" ", start)
         if next_space != -1:
