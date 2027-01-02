@@ -257,3 +257,33 @@ Eval set for the multilingual assistant. Only use source URLs you have opened yo
 - Key facts: [depends on state, asks for clarification or gives Queensland example]
 - Source URL: https://www.rta.qld.gov.au/starting-a-tenancy/rental-bond
 - Date checked: 2026-12-12
+
+## Q27
+- Language: EN
+- Type: single-fact
+- Twin of: Q2
+- Question: In Queensland, which organisation must a landlord lodge the rental bond with?
+- Expected answer (short): The Residential Tenancies Authority (RTA).
+- Key facts: [Residential Tenancies Authority (RTA)]
+- Source URL: https://www.rta.qld.gov.au/starting-a-tenancy/rental-bond
+- Date checked: 2027-01-02
+
+## Q28
+- Language: EN
+- Type: single-fact
+- Twin of: Q12
+- Question: In Queensland, how many days' notice must a landlord give before a routine inspection?
+- Expected answer (short): 7 days, and no more than once every 3 months.
+- Key facts: [7 days notice, max once every 3 months]
+- Source URL: https://www.rta.qld.gov.au/during-a-tenancy/living-in-the-property/routine-inspections
+- Date checked: 2027-01-02
+
+## Q29
+- Language: EN
+- Type: single-fact
+- Twin of: Q13
+- Question: If a tenant breaks their lease early in Queensland, what might they have to pay?
+- Expected answer (short): Reletting costs or other compensation.
+- Key facts: [reletting costs, compensation possible]
+- Source URL: https://www.rta.qld.gov.au/breaklease
+- Date checked: 2027-01-02
