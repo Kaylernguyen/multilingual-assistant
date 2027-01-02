@@ -5,6 +5,7 @@ Run from the repo root:
 """
 
 import re
+import time
 from collections import defaultdict
 from pathlib import Path
 
@@ -50,7 +51,10 @@ def report(title: str, hits: dict[str, list[bool]]) -> None:
 if __name__ == "__main__":
     questions = load_questions(QUESTIONS_FILE)
     model = load_model()
+    t0 = time.perf_counter()
     chunks, vectors = build_index(model)
+    index_seconds = time.perf_counter() - t0
+    print(f"indexing: len(chunks)={len(chunks)} chunks in {index_seconds:.1f}s")
 
     all_hits: list[bool] = []
     by_language: dict[str, list[bool]] = defaultdict(list)

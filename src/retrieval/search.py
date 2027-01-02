@@ -9,7 +9,25 @@ from sentence_transformers import SentenceTransformer
 
 from src.retrieval.chunker import RAW_DIR, chunk_page, load_page
 
-MODEL_NAME = "intfloat/multilingual-e5-small"
+# each model's settings. e5 needs "query:"/"passage:" labels, bge3 uses none.
+MODELs = {
+    "e5-small": {
+        "name": "intfloat/multilingual-e5-small",
+        "query_prefix": "query: ",
+        "passage_prefix": "passage: ",
+    },
+    "bge-m3": {
+        "name": "BAAI/bge-m3",
+        "query_prefix": "",
+        "passage_prefix": "",
+    },
+}
+
+ACTIVE = "bge-m3" # switch the model here.
+
+MODEL_NAME = MODELs[ACTIVE]["name"]
+QUERY_PREFIX = MODELs[ACTIVE]["query_prefix"]
+PASSAGE_PREFIX = MODELs[ACTIVE]["passage_prefix"]
 
 # e5 was trained with these labels. Leaving them out hurts search quality.
 QUERY_PREFIX = "query: "

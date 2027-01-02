@@ -25,3 +25,5 @@ Q23 analysis: the English version of the question retrieves the break-lease page
 With 69 pages (50 distractors), recall@5 = 0.81 (EN 0.92, VI 0.69). 4 of 5 misses are VI renting questions: the model finds the right area (RTA renting) but the wrong page. Long pages (20+ chunks) show up for unrelated queries. I checked and it isn't boilerplate; more chunks just means more chances to score high.
 
 Twin test: English versions of the 4 missed VI renting questions all hit (4/4 pairs VI miss, EN hit). Confirms a cross-lingual weakness in e5-small on this domain. Overall recall@5 0.83 (EN 0.94, VI 0.69) with 29 questions.
+
+Cost: bge-m3 indexes 660 chunks in 257.5s vs 21.6s for e5-small (~12× slower). Acceptable because indexing happens offline, once per page update. Chose bge-m3 as the default: +0.23 VI recall, EN unchanged.
